@@ -1,9 +1,9 @@
 ---
-name: fast-docker-builds
+name: dockerfile-optimization
 description: Writes, reviews and speeds up multi-stage Dockerfiles and docker buildx / BuildKit pipelines, with a focus on cache reuse, including external cache (registry or S3) for ephemeral or multi-node builders. Use whenever creating or editing a Dockerfile, .dockerignore, bake file or CI image build, when image builds are slow or the cache keeps missing, and when setting up --cache-to/--cache-from, cache mounts, buildkitd pools or multi-platform builds, even if the request only says "containerize this".
 ---
 
-# Fast Docker builds
+# Dockerfile optimization
 
 Aim for the lowest expected build time on the builders that will really run it: for each kind of change, how often it happens × the work it triggers, plus the time spent moving cache. When two rules of thumb conflict, that sum decides.
 

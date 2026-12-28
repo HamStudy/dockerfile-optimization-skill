@@ -1,4 +1,4 @@
-# fast-docker-builds skill
+# dockerfile-optimization skill
 
 A skill that teaches coding agents to write multi-stage Dockerfiles that build
 quickly, and to keep them quick when the builder starts with no local cache.
@@ -24,7 +24,7 @@ an agent can adapt when a project doesn't fit the usual patterns:
 ## What's in it
 
 ```text
-skills/fast-docker-builds/
+skills/dockerfile-optimization/
 ├── SKILL.md              # how BuildKit decides, shaping stages, measuring
 └── references/
     └── remote-cache.md   # registry and S3 cache, several platforms, builder pools
@@ -40,5 +40,5 @@ involved. Both files were checked against BuildKit v0.35 and buildx v0.39
 npx skills add HamStudy/dockerfile-optimization-skill
 ```
 
-Or copy `skills/fast-docker-builds/` into a skill directory that your coding
-agent supports.
+Or copy `skills/dockerfile-optimization/` into a skill directory that your
+coding agent supports.
